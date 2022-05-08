@@ -26,3 +26,5 @@ Wanneer ik de app download, wil ik een account kunnen maken, zodat ik mijn kledi
 Ik ga een matching app maken gericht naar mensen die kleding willen ruilen met elkaar. Het gaat om het ruilen van kleding tussen de ene gebruiker naar de andere, dus tweedehandskleding. De doelgroep hierin zijn vooral jongeren, omdat die vaker milieubewuster zijn en hierdoor sneller meedoen aan een kleding ruil.
 
 ## Lofi Wireframes
+![lofi wireframes,project](https://user-images.githubusercontent.com/95106559/167317016-644ce16b-eba8-4eed-a357-d130e410d08d.jpg)
+
