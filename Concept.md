@@ -2,8 +2,12 @@
 Ik ga een matching app maken gericht naar mensen die kleding willen ruilen met elkaar. Het gaat om het ruilen van kleding tussen de ene gebruiker naar de andere, dus tweedehandskleding. 
 
 
-## doelgroep
-De doelgroep hierin zijn vooral jongeren, omdat die vaker milieubewuster zijn en hierdoor sneller meedoen aan een kleding ruil.
+## Doelgroep
+De doelgroep voor mijn concept zijn vooral jongeren (voornamelijk vrouwen), omdat die vaker milieubewuster zijn en hierdoor sneller meedoen aan een kleding ruil. 
+
+## Vinted
+Vinted is een vergelijkbare app met mijn concept idee. Het gaat namelijk om het verkopen van tweedehandskleding en daardoor mensen met elkaar in contact brengen. 
+Ik vind de app Vinted erg fijn werken, het is overzichtelijk en het verkopen gaat erg gemakkelijk. Mijn app wordt wel anders sinds het niet een webshop wordt, maar een matchingsapplicatie. Hierin moet ik dus goed letten op de overzichtelijkheid van de app en het inwisselen van kleding gemakkelijk houden.
 
 
 ## Job stories
