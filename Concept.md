@@ -1,10 +1,10 @@
-##Idee en concept
+## Idee en concept
 Ik ga een matching app maken gericht naar mensen die kleding willen ruilen met elkaar. Het gaat om het ruilen van kleding tussen de ene gebruiker naar de andere, dus tweedehandskleding. 
 
-##doelgroep
+## doelgroep
 De doelgroep hierin zijn vooral jongeren, omdat die vaker milieubewuster zijn en hierdoor sneller meedoen aan een kleding ruil.
 
-##Job stories
+## Job stories
 
 wanneer ik een account heb wil ik nieuwe mensen ontmoeten buiten mijn kledingstijl zodat ik met hun mijn kledingstijl kan veranderen
 Wanneer ik een account heb wil ik nieuwe mensen ontmoeten met dezelfde kledingstijl om met hun een afspraak te kunnen maken
