@@ -1,12 +1,3 @@
 # Home
 
-##Welkom
-Welkom bij mijn wiki van mijn repository!! :D
-
-## Wat vind je hier?
-
-tekst tekst tekst
-
-Concept
-
-Tekst tekst tekst
+[Concept](https://github.com/isabel8899/Blok_Tech/wiki/Concept)
