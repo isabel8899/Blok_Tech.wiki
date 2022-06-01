@@ -1,4 +1,7 @@
-# Welkom bij mijn wiki van mijn repository
+# Home
+
+##Welkom
+Welkom bij mijn wiki van mijn repository!! :D
 
 ## Wat vind je hier?
 
