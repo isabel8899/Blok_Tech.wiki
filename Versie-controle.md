@@ -1,5 +1,3 @@
-## Versie controle
-
 ### Git commits
 Git commits zijn erg belangrijk. Deze zorgen er namelijk voor dat je verschillende versies van je werk hebt opgeslagen en overzichtelijk kan terugzien welke veranderingen er zijn gemaakt aan je code. Het is daarom ook erg belangrijk dat je altijd een kort tekstje neerzet die je veranderingen kort samenvatten. Dit is handig om zelf later naar terug te kijken, maar ook in een teamverband is het fijn voor je teamgenoten.
 
