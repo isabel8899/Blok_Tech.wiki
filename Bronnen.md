@@ -1,0 +1,5 @@
+- https://eslint.org/
+- https://x-team.com/blog/best-vscode-extensions/
+- https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues
+- https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-branches
+- https://www.deondernemer.nl/actueel/tweedehandskledingplatform-vinted-wil-nu-ook-ons-land-veroveren~1094486?referrer=https%3A%2F%2Fwww.google.com%2F
