@@ -8,7 +8,7 @@ Ik vind de app Vinted erg fijn werken, het is overzichtelijk en het verkopen gaa
 
 
 ## Doelgroep
-De doelgroep is vergelijkbaar met vinted en zijn dus vooral jongere vrouwen (Timmer, 2019). Dit komt doordat zij vaker milieubewuster en ook meer bezig met kleding en hierdoor sneller meedoen aan een kleding ruil. 
+De doelgroep is vergelijkbaar met vinted en zijn dus vooral jongere vrouwen. Dit komt doordat zij vaker milieubewuster en ook meer bezig met kleding en hierdoor sneller meedoen aan een kleding ruil. 
 
 
 ## Job stories
@@ -35,3 +35,7 @@ Wanneer ik de app download, wil ik een account kunnen maken, zodat ik mijn kledi
 
 ## Lofi Wireframes
 ![lofi wireframes,project](https://user-images.githubusercontent.com/95106559/167317016-644ce16b-eba8-4eed-a357-d130e410d08d.jpg)
+
+
+## bronnen
+1. https://www.deondernemer.nl/actueel/tweedehandskledingplatform-vinted-wil-nu-ook-ons-land-veroveren~1094486?referrer=https%3A%2F%2Fwww.google.com%2F
